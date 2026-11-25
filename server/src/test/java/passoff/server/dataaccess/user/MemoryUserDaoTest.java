@@ -7,14 +7,14 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import datamodel.UserData;
-import server.dataaccess.DataAccessException;
-import server.dataaccess.user.MemoryUserDAO;
-import server.dataaccess.user.UserDAO;
+import server.dataaccess.exceptions.DataAccessException;
+import server.dataaccess.user.MemoryUserDao;
+import server.dataaccess.user.UserDao;
 
-public class MemoryUserDAOTest extends AbstractUserDAOTest {
+public class MemoryUserDaoTest extends AbstractUserDaoTest {
     @Override 
-    protected UserDAO createUserDAO() {
-        return new MemoryUserDAO();
+    protected UserDao createUserDAO() {
+        return new MemoryUserDao();
     }
 
     @Test 

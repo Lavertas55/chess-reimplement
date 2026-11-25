@@ -8,11 +8,11 @@ import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
 import datamodel.UserData;
-import server.dataaccess.DataAccessException;
-import server.dataaccess.user.UserDAO;
+import server.dataaccess.exceptions.DataAccessException;
+import server.dataaccess.user.UserDao;
 
-abstract class AbstractUserDAOTest {
-    protected UserDAO userDao;
+abstract class AbstractUserDaoTest {
+    protected UserDao userDao;
 
     @BeforeEach
     public void setup() throws DataAccessException {
@@ -20,7 +20,7 @@ abstract class AbstractUserDAOTest {
         seedData();
     }
 
-    protected abstract UserDAO createUserDAO();
+    protected abstract UserDao createUserDAO();
 
     protected void seedData() throws DataAccessException {
         userDao.addUser(new UserData("u1", "u1", "u1"));
