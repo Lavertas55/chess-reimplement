@@ -1,4 +1,4 @@
-package passoff.server.dataaccess.auth;
+package dataaccess.auth;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
 import static org.junit.jupiter.api.Assertions.assertNotNull;

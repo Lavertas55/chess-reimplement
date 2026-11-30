@@ -1,4 +1,4 @@
-package passoff.server.dataaccess.game;
+package dataaccess.game;
 
 import server.dataaccess.game.GameDao;
 import server.dataaccess.game.MemoryGameDao;

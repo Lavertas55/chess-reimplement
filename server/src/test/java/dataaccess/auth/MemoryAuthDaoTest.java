@@ -1,4 +1,4 @@
-package passoff.server.dataaccess.auth;
+package dataaccess.auth;
 
 import server.dataaccess.auth.AuthDao;
 import server.dataaccess.auth.MemoryAuthDao;
