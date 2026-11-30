@@ -1,7 +1,7 @@
-package server.dataaccess.user;
+package dataaccess.user;
 
+import dataaccess.exceptions.DataAccessException;
 import datamodel.UserData;
-import server.dataaccess.exceptions.DataAccessException;
 
 public interface UserDao {
     public UserData getUser(int id);

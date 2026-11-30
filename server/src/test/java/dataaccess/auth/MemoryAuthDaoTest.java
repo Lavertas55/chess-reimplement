@@ -1,7 +1,7 @@
 package dataaccess.auth;
 
-import server.dataaccess.auth.AuthDao;
-import server.dataaccess.auth.MemoryAuthDao;
+import dataaccess.auth.AuthDao;
+import dataaccess.auth.MemoryAuthDao;
 
 public class MemoryAuthDaoTest extends AbstractAuthDaoTest {
     @Override

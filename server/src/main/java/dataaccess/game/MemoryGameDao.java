@@ -1,10 +1,10 @@
-package server.dataaccess.game;
+package dataaccess.game;
 
 import java.util.HashMap;
 import java.util.Map;
 
+import dataaccess.exceptions.DataAccessException;
 import datamodel.GameData;
-import server.dataaccess.exceptions.DataAccessException;
 
 public class MemoryGameDao implements GameDao {
     private final Map<Integer, GameData> store = new HashMap<>();

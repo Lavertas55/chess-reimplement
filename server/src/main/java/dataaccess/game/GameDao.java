@@ -1,7 +1,7 @@
-package server.dataaccess.game;
+package dataaccess.game;
 
+import dataaccess.exceptions.DataAccessException;
 import datamodel.GameData;
-import server.dataaccess.exceptions.DataAccessException;
 
 public interface GameDao {
     public GameData getGame(int gameId);

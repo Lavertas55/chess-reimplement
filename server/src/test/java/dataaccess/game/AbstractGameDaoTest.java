@@ -7,9 +7,9 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import dataaccess.exceptions.DataAccessException;
+import dataaccess.game.GameDao;
 import datamodel.GameData;
-import server.dataaccess.exceptions.DataAccessException;
-import server.dataaccess.game.GameDao;
 
 public abstract class AbstractGameDaoTest {
     protected GameDao gameDao;

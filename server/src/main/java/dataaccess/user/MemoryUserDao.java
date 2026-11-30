@@ -1,9 +1,9 @@
-package server.dataaccess.user;
+package dataaccess.user;
 
 import java.util.HashMap;
 
+import dataaccess.exceptions.DataAccessException;
 import datamodel.UserData;
-import server.dataaccess.exceptions.DataAccessException;
 
 public class MemoryUserDao implements UserDao {
     private final HashMap<Integer, UserData> store = new HashMap<>();

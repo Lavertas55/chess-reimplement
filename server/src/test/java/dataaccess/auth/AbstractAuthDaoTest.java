@@ -7,8 +7,8 @@ import org.junit.jupiter.api.BeforeEach;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import dataaccess.auth.AuthDao;
 import datamodel.AuthData;
-import server.dataaccess.auth.AuthDao;
 
 public abstract class AbstractAuthDaoTest {
     protected AuthDao authDao;

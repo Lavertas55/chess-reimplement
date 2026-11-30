@@ -1,4 +1,4 @@
-package server.dataaccess.auth;
+package dataaccess.auth;
 
 import datamodel.AuthData;
 

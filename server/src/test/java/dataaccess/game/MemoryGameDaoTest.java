@@ -1,7 +1,7 @@
 package dataaccess.game;
 
-import server.dataaccess.game.GameDao;
-import server.dataaccess.game.MemoryGameDao;
+import dataaccess.game.GameDao;
+import dataaccess.game.MemoryGameDao;
 
 public class MemoryGameDaoTest extends AbstractGameDaoTest {
     @Override

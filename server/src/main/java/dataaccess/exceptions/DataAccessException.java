@@ -1,4 +1,4 @@
-package server.dataaccess.exceptions;
+package dataaccess.exceptions;
 
 /**
  * Indicates there was an error connecting to the database

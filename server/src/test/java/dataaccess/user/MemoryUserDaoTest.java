@@ -6,10 +6,10 @@ import static org.junit.jupiter.api.Assertions.assertThrows;
 import org.junit.jupiter.api.DisplayName;
 import org.junit.jupiter.api.Test;
 
+import dataaccess.exceptions.DataAccessException;
+import dataaccess.user.MemoryUserDao;
+import dataaccess.user.UserDao;
 import datamodel.UserData;
-import server.dataaccess.exceptions.DataAccessException;
-import server.dataaccess.user.MemoryUserDao;
-import server.dataaccess.user.UserDao;
 
 public class MemoryUserDaoTest extends AbstractUserDaoTest {
     @Override 
