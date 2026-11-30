@@ -11,7 +11,7 @@ import datamodel.UserData;
 import server.dataaccess.exceptions.DataAccessException;
 import server.dataaccess.user.UserDao;
 
-abstract class AbstractUserDaoTest {
+public abstract class AbstractUserDaoTest {
     protected UserDao userDao;
 
     @BeforeEach
